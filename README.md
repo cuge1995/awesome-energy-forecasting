@@ -105,6 +105,7 @@ list of papers, code, and other resources focus on energy forecasting.
 
 - [MCM distribution forecasting](https://github.com/SheperoMah/MCM-distribution-forecasting)
 - [multivariate-time-series-deep-learning](https://github.com/aleksei-mashlakov/multivariate-deep-learning)
+- [powercure-bess-benchmark](https://github.com/kidcrazequ/powercure-bess-benchmark): Causal day-ahead electricity spot price forecasting benchmark (`EPEX DE-LU` & `AEMO NEM SA1`) with Open-Meteo NWP alignment, exact HiGHS MILP negative-price BESS arbitrage solver, and daily SHA-256 pre-cutoff verification.
 
 
 ## Datasets
